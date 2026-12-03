@@ -34,7 +34,7 @@ return new class extends Migration
 
         Schema::create('queue_monitor_metrics', function (Blueprint $table) {
             $table->id();
-            $table->timestamp('bucket');
+            $table->timestamp('bucket')->useCurrent();
             $table->string('connection');
             $table->string('queue');
             $table->unsignedInteger('processed')->default(0);
@@ -59,7 +59,7 @@ return new class extends Migration
             $table->timestamp('started_at')->nullable();
             $table->timestamp('job_started_at')->nullable();
             $table->timestamp('busy_until')->nullable();
-            $table->timestamp('last_seen_at')->index();
+            $table->timestamp('last_seen_at')->useCurrent()->index();
         });
 
         Schema::create('queue_monitor_audits', function (Blueprint $table) {
@@ -72,7 +72,7 @@ return new class extends Migration
             $table->text('target')->nullable();
             $table->text('meta')->nullable();
             $table->string('ip', 45)->nullable();
-            $table->timestamp('created_at')->index();
+            $table->timestamp('created_at')->useCurrent()->index();
         });
     }
 
