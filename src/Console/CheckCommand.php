@@ -1,8 +1,8 @@
 <?php
 
-namespace Angga\QueueMonitor\Console;
+namespace UptdPelita\QueueMonitor\Console;
 
-use Angga\QueueMonitor\Services\AlertChecker;
+use UptdPelita\QueueMonitor\Services\AlertChecker;
 use Illuminate\Console\Command;
 use Symfony\Component\Console\Attribute\AsCommand;
 

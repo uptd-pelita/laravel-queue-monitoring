@@ -1,5 +1,5 @@
 {
-    "name": "angga/queue-monitor",
+    "name": "uptd-pelita/laravel-queue-monitoring",
     "description": "Horizon-style queue dashboard for Laravel: monitor, inspect, retry, pause, resume and clear jobs on Redis, database and other queue drivers.",
     "type": "library",
     "license": "MIT",
@@ -26,13 +26,13 @@
     },
     "autoload": {
         "psr-4": {
-            "Angga\\QueueMonitor\\": "src/"
+            "UptdPelita\\QueueMonitor\\": "src/"
         }
     },
     "extra": {
         "laravel": {
             "providers": [
-                "Angga\\QueueMonitor\\QueueMonitorServiceProvider"
+                "UptdPelita\\QueueMonitor\\QueueMonitorServiceProvider"
             ]
         }
     },

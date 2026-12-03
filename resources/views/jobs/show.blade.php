@@ -1,4 +1,4 @@
-@extends(\Angga\QueueMonitor\QueueMonitor::layout())
+@extends(\UptdPelita\QueueMonitor\QueueMonitor::layout())
 
 @section('qm-subtitle')
     <span class="{{ $ui->statusBadge($job->status) }}">{{ ucfirst($job->status) }}</span>

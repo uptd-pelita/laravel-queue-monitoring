@@ -1,12 +1,12 @@
 <?php
 
-namespace Angga\QueueMonitor\Services;
+namespace UptdPelita\QueueMonitor\Services;
 
-use Angga\QueueMonitor\Data\QueueSnapshot;
-use Angga\QueueMonitor\Inspectors\InspectorFactory;
-use Angga\QueueMonitor\Inspectors\QueueInspector;
-use Angga\QueueMonitor\Repositories\FailedJobRepository;
-use Angga\QueueMonitor\Repositories\WorkerRepository;
+use UptdPelita\QueueMonitor\Data\QueueSnapshot;
+use UptdPelita\QueueMonitor\Inspectors\InspectorFactory;
+use UptdPelita\QueueMonitor\Inspectors\QueueInspector;
+use UptdPelita\QueueMonitor\Repositories\FailedJobRepository;
+use UptdPelita\QueueMonitor\Repositories\WorkerRepository;
 use Illuminate\Support\Facades\Cache;
 use Throwable;
 

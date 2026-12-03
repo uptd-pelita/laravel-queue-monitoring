@@ -1,16 +1,16 @@
 <?php
 
-namespace Angga\QueueMonitor;
+namespace UptdPelita\QueueMonitor;
 
-use Angga\QueueMonitor\Console\CheckCommand;
-use Angga\QueueMonitor\Console\PruneCommand;
-use Angga\QueueMonitor\Http\Middleware\Authorize;
-use Angga\QueueMonitor\Inspectors\InspectorFactory;
-use Angga\QueueMonitor\Listeners\QueueEventSubscriber;
-use Angga\QueueMonitor\Repositories\FailedJobRepository;
-use Angga\QueueMonitor\Services\QueueRegistry;
-use Angga\QueueMonitor\Support\Format;
-use Angga\QueueMonitor\Support\Theme;
+use UptdPelita\QueueMonitor\Console\CheckCommand;
+use UptdPelita\QueueMonitor\Console\PruneCommand;
+use UptdPelita\QueueMonitor\Http\Middleware\Authorize;
+use UptdPelita\QueueMonitor\Inspectors\InspectorFactory;
+use UptdPelita\QueueMonitor\Listeners\QueueEventSubscriber;
+use UptdPelita\QueueMonitor\Repositories\FailedJobRepository;
+use UptdPelita\QueueMonitor\Services\QueueRegistry;
+use UptdPelita\QueueMonitor\Support\Format;
+use UptdPelita\QueueMonitor\Support\Theme;
 use Illuminate\Console\Scheduling\Schedule;
 use Illuminate\Support\Facades\Event;
 use Illuminate\Support\Facades\Gate;

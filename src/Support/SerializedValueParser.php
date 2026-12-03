@@ -1,6 +1,6 @@
 <?php
 
-namespace Angga\QueueMonitor\Support;
+namespace UptdPelita\QueueMonitor\Support;
 
 use InvalidArgumentException;
 

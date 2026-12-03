@@ -1,4 +1,4 @@
-@extends(\Angga\QueueMonitor\QueueMonitor::layout())
+@extends(\UptdPelita\QueueMonitor\QueueMonitor::layout())
 
 @section('qm-subtitle')
     Finished job attempts recorded from your workers (kept {{ config('queue-monitor.retention.history') }} hours).

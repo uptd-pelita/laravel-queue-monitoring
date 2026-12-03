@@ -1,7 +1,7 @@
 # Laravel Queue Monitor
 
-[![Latest Version on Packagist](https://img.shields.io/packagist/v/angga/queue-monitor.svg)](https://packagist.org/packages/angga/queue-monitor)
-[![License](https://img.shields.io/packagist/l/angga/queue-monitor.svg)](LICENSE)
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/uptd-pelita/laravel-queue-monitoring.svg)](https://packagist.org/packages/uptd-pelita/laravel-queue-monitoring)
+[![License](https://img.shields.io/packagist/l/uptd-pelita/laravel-queue-monitoring.svg)](LICENSE)
 
 A Horizon-style dashboard for Laravel queues. See how many jobs are pending, running and failed, open any job to inspect its payload, retry failed jobs, and pause, resume or clear queues from the browser.
 
@@ -35,7 +35,7 @@ Unlike Horizon, it works with the **database** driver as well as **Redis**, and 
 ## Installation
 
 ```bash
-composer require angga/queue-monitor
+composer require uptd-pelita/laravel-queue-monitoring
 php artisan migrate
 php artisan queue:restart
 ```
@@ -206,7 +206,7 @@ Set `QUEUE_MONITOR_THEME` to one of:
 The Tailwind CDN build is fine for internal tools. For production, compile the package views with your own Tailwind build. Add this line to your CSS (for example `resources/css/app.css`):
 
 ```css
-@source "../../vendor/angga/queue-monitor/resources/views";
+@source "../../vendor/uptd-pelita/laravel-queue-monitoring/resources/views";
 ```
 
 Then stop loading the CDN build:
@@ -295,7 +295,7 @@ QUEUE_MONITOR_ALERT_WEBHOOK=https://hooks.slack.com/services/XXX/YYY/ZZZ
 To handle alerts in your own code, for example to send Telegram or WhatsApp messages, listen to the event:
 
 ```php
-use Angga\QueueMonitor\Events\QueueAlertTriggered;
+use UptdPelita\QueueMonitor\Events\QueueAlertTriggered;
 use Illuminate\Support\Facades\Event;
 
 Event::listen(function (QueueAlertTriggered $alert) {
@@ -402,10 +402,19 @@ The connection could not be read. Hover over the badge to see the error, which i
 
 ## Upgrading and uninstalling
 
+**Moving from `angga/queue-monitor`:** this package was first published as `angga/queue-monitor` with the `Angga\QueueMonitor` namespace. The tables, config keys, routes and gates are unchanged, so no migration is needed. Only the PHP namespace changed.
+
+```bash
+composer remove angga/queue-monitor
+composer require uptd-pelita/laravel-queue-monitoring
+```
+
+Then replace `Angga\QueueMonitor` with `UptdPelita\QueueMonitor` in your own code (for example event listeners and tests), and run `php artisan queue:restart`.
+
 **Upgrade:**
 
 ```bash
-composer update angga/queue-monitor
+composer update uptd-pelita/laravel-queue-monitoring
 php artisan migrate
 php artisan queue:restart
 ```
@@ -413,8 +422,8 @@ php artisan queue:restart
 **Uninstall.** Drop the package tables first, while the package is still installed. Only migrations in this path are rolled back; the others are reported as "Migration not found" and left untouched.
 
 ```bash
-php artisan migrate:reset --path=vendor/angga/queue-monitor/database/migrations
-composer remove angga/queue-monitor
+php artisan migrate:reset --path=vendor/uptd-pelita/laravel-queue-monitoring/database/migrations
+composer remove uptd-pelita/laravel-queue-monitoring
 rm -f config/queue-monitor.php
 ```
 

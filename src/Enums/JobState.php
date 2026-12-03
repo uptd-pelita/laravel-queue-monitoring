@@ -1,6 +1,6 @@
 <?php
 
-namespace Angga\QueueMonitor\Enums;
+namespace UptdPelita\QueueMonitor\Enums;
 
 enum JobState: string
 {

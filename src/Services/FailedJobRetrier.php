@@ -1,9 +1,9 @@
 <?php
 
-namespace Angga\QueueMonitor\Services;
+namespace UptdPelita\QueueMonitor\Services;
 
-use Angga\QueueMonitor\Data\FailedJob;
-use Angga\QueueMonitor\Repositories\FailedJobRepository;
+use UptdPelita\QueueMonitor\Data\FailedJob;
+use UptdPelita\QueueMonitor\Repositories\FailedJobRepository;
 use DateTimeInterface;
 use Illuminate\Contracts\Encryption\Encrypter;
 use Illuminate\Contracts\Events\Dispatcher;

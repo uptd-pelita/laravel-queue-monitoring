@@ -1,4 +1,4 @@
-@extends(\Angga\QueueMonitor\QueueMonitor::layout())
+@extends(\UptdPelita\QueueMonitor\QueueMonitor::layout())
 
 @section('qm-subtitle')
     Connection <strong>{{ $connection }}</strong> · driver {{ $snapshot->driver }}
@@ -48,8 +48,8 @@
         <div class="{{ $ui('section card') }}">
             <div class="{{ $ui('card-body') }}" style="padding-bottom:0">
                 <nav class="{{ $ui('tabs') }}" aria-label="Job state">
-                    @foreach(\Angga\QueueMonitor\Enums\JobState::cases() as $tab)
-                        @php($tabCount = match ($tab) { \Angga\QueueMonitor\Enums\JobState::Pending => $snapshot->pending, \Angga\QueueMonitor\Enums\JobState::Delayed => $snapshot->delayed, \Angga\QueueMonitor\Enums\JobState::Reserved => $snapshot->reserved })
+                    @foreach(\UptdPelita\QueueMonitor\Enums\JobState::cases() as $tab)
+                        @php($tabCount = match ($tab) { \UptdPelita\QueueMonitor\Enums\JobState::Pending => $snapshot->pending, \UptdPelita\QueueMonitor\Enums\JobState::Delayed => $snapshot->delayed, \UptdPelita\QueueMonitor\Enums\JobState::Reserved => $snapshot->reserved })
                         <a class="{{ $ui($tab === $state ? 'tab-active' : 'tab') }}" href="{{ route('queue-monitor.queues.show', $routeParams + ['state' => $tab->value]) }}">
                             {{ $tab->label() }} <span class="{{ $ui('badge badge-neutral') }}">{{ $fmt->number($tabCount) }}</span>
                         </a>
@@ -69,7 +69,7 @@
                             <th>Job</th>
                             <th class="qm-num">Attempts</th>
                             <th>Dispatched</th>
-                            <th>{{ $state === \Angga\QueueMonitor\Enums\JobState::Reserved ? 'Reserved' : 'Available' }}</th>
+                            <th>{{ $state === \UptdPelita\QueueMonitor\Enums\JobState::Reserved ? 'Reserved' : 'Available' }}</th>
                             <th class="qm-num">Actions</th>
                         </tr>
                         </thead>
@@ -84,7 +84,7 @@
                                 <td class="qm-num">{{ $job->attempts }}</td>
                                 <td class="qm-nowrap" title="{{ $fmt->datetime($job->createdAt) }}">{{ $fmt->relative($job->createdAt) }}</td>
                                 <td class="qm-nowrap">
-                                    @if($state === \Angga\QueueMonitor\Enums\JobState::Reserved)
+                                    @if($state === \UptdPelita\QueueMonitor\Enums\JobState::Reserved)
                                         <span title="{{ $fmt->datetime($job->reservedAt) }}">{{ $fmt->relative($job->reservedAt) }}</span>
                                     @else
                                         <span title="{{ $fmt->datetime($job->availableAt) }}">{{ $job->availableAt ? $fmt->relative($job->availableAt) : 'now' }}</span>

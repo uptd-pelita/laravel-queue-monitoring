@@ -1,8 +1,8 @@
 <?php
 
-namespace Angga\QueueMonitor\Notifications;
+namespace UptdPelita\QueueMonitor\Notifications;
 
-use Angga\QueueMonitor\Events\QueueAlertTriggered;
+use UptdPelita\QueueMonitor\Events\QueueAlertTriggered;
 use Illuminate\Notifications\Messages\MailMessage;
 use Illuminate\Notifications\Notification;
 

@@ -1,8 +1,8 @@
 <?php
 
-namespace Angga\QueueMonitor\Repositories;
+namespace UptdPelita\QueueMonitor\Repositories;
 
-use Angga\QueueMonitor\QueueMonitor;
+use UptdPelita\QueueMonitor\QueueMonitor;
 use Illuminate\Database\Query\Builder;
 use Illuminate\Pagination\LengthAwarePaginator;
 use Illuminate\Support\Collection;

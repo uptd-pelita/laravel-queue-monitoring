@@ -1,6 +1,6 @@
 <?php
 
-namespace Angga\QueueMonitor\Events;
+namespace UptdPelita\QueueMonitor\Events;
 
 use Illuminate\Foundation\Events\Dispatchable;
 

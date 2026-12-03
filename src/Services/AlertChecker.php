@@ -1,12 +1,12 @@
 <?php
 
-namespace Angga\QueueMonitor\Services;
+namespace UptdPelita\QueueMonitor\Services;
 
-use Angga\QueueMonitor\Events\QueueAlertTriggered;
-use Angga\QueueMonitor\Notifications\QueueAlertNotification;
-use Angga\QueueMonitor\Repositories\FailedJobRepository;
-use Angga\QueueMonitor\Repositories\WorkerRepository;
-use Angga\QueueMonitor\Support\Format;
+use UptdPelita\QueueMonitor\Events\QueueAlertTriggered;
+use UptdPelita\QueueMonitor\Notifications\QueueAlertNotification;
+use UptdPelita\QueueMonitor\Repositories\FailedJobRepository;
+use UptdPelita\QueueMonitor\Repositories\WorkerRepository;
+use UptdPelita\QueueMonitor\Support\Format;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Notification;

@@ -1,4 +1,4 @@
-@extends(\Angga\QueueMonitor\QueueMonitor::layout())
+@extends(\UptdPelita\QueueMonitor\QueueMonitor::layout())
 
 @php($status = $batch->cancelled() ? 'cancelled' : ($batch->finished() ? 'finished' : ($batch->hasFailures() ? 'failed' : 'running')))
 

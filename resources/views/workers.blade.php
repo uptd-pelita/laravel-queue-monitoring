@@ -1,4 +1,4 @@
-@extends(\Angga\QueueMonitor\QueueMonitor::layout())
+@extends(\UptdPelita\QueueMonitor\QueueMonitor::layout())
 
 @section('qm-subtitle')
     Processes running <code>queue:work</code> that report a heartbeat every {{ config('queue-monitor.heartbeat_seconds') }}s.

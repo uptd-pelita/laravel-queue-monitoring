@@ -1,4 +1,4 @@
-@extends(\Angga\QueueMonitor\QueueMonitor::layout())
+@extends(\UptdPelita\QueueMonitor\QueueMonitor::layout())
 
 @section('qm-subtitle')
     Failed {{ $fmt->relative($job->failedAt) }} on {{ $job->connection }}:{{ $job->queue }}

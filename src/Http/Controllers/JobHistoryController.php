@@ -1,11 +1,11 @@
 <?php
 
-namespace Angga\QueueMonitor\Http\Controllers;
+namespace UptdPelita\QueueMonitor\Http\Controllers;
 
-use Angga\QueueMonitor\QueueMonitor;
-use Angga\QueueMonitor\Repositories\FailedJobRepository;
-use Angga\QueueMonitor\Repositories\JobHistoryRepository;
-use Angga\QueueMonitor\Support\PayloadPresenter;
+use UptdPelita\QueueMonitor\QueueMonitor;
+use UptdPelita\QueueMonitor\Repositories\FailedJobRepository;
+use UptdPelita\QueueMonitor\Repositories\JobHistoryRepository;
+use UptdPelita\QueueMonitor\Support\PayloadPresenter;
 use Illuminate\Contracts\View\View;
 use Illuminate\Http\Request;
 

@@ -1,6 +1,6 @@
 <?php
 
-namespace Angga\QueueMonitor\Inspectors;
+namespace UptdPelita\QueueMonitor\Inspectors;
 
 use Illuminate\Queue\DatabaseQueue;
 use Illuminate\Queue\QueueManager;

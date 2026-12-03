@@ -170,7 +170,7 @@ return [
     |--------------------------------------------------------------------------
     |
     | "queue-monitor:check" evaluates these rules. A triggered rule dispatches
-    | the Angga\QueueMonitor\Events\QueueAlertTriggered event and notifies the
+    | the UptdPelita\QueueMonitor\Events\QueueAlertTriggered event and notifies the
     | configured mail addresses and webhook (Slack-compatible JSON {"text"}).
     | Set a threshold to null to disable that rule.
     |

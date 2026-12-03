@@ -1,6 +1,6 @@
 <?php
 
-namespace Angga\QueueMonitor\Data;
+namespace UptdPelita\QueueMonitor\Data;
 
 use Carbon\CarbonImmutable;
 use Illuminate\Support\Str;

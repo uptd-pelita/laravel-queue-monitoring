@@ -1,8 +1,8 @@
 <?php
 
-namespace Angga\QueueMonitor\Http\Controllers;
+namespace UptdPelita\QueueMonitor\Http\Controllers;
 
-use Angga\QueueMonitor\Repositories\AuditRepository;
+use UptdPelita\QueueMonitor\Repositories\AuditRepository;
 use Illuminate\Contracts\View\View;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;

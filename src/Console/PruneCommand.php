@@ -1,12 +1,12 @@
 <?php
 
-namespace Angga\QueueMonitor\Console;
+namespace UptdPelita\QueueMonitor\Console;
 
-use Angga\QueueMonitor\QueueMonitor;
-use Angga\QueueMonitor\Repositories\AuditRepository;
-use Angga\QueueMonitor\Repositories\JobHistoryRepository;
-use Angga\QueueMonitor\Repositories\MetricsRepository;
-use Angga\QueueMonitor\Repositories\WorkerRepository;
+use UptdPelita\QueueMonitor\QueueMonitor;
+use UptdPelita\QueueMonitor\Repositories\AuditRepository;
+use UptdPelita\QueueMonitor\Repositories\JobHistoryRepository;
+use UptdPelita\QueueMonitor\Repositories\MetricsRepository;
+use UptdPelita\QueueMonitor\Repositories\WorkerRepository;
 use Illuminate\Console\Command;
 use Symfony\Component\Console\Attribute\AsCommand;
 

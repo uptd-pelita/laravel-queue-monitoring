@@ -1,9 +1,9 @@
 <?php
 
-namespace Angga\QueueMonitor\Http\Controllers;
+namespace UptdPelita\QueueMonitor\Http\Controllers;
 
-use Angga\QueueMonitor\Repositories\FailedJobRepository;
-use Angga\QueueMonitor\Services\FailedJobRetrier;
+use UptdPelita\QueueMonitor\Repositories\FailedJobRepository;
+use UptdPelita\QueueMonitor\Services\FailedJobRetrier;
 use Illuminate\Bus\Batch;
 use Illuminate\Bus\BatchRepository;
 use Illuminate\Bus\DatabaseBatchRepository;

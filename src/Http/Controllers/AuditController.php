@@ -1,9 +1,9 @@
 <?php
 
-namespace Angga\QueueMonitor\Http\Controllers;
+namespace UptdPelita\QueueMonitor\Http\Controllers;
 
-use Angga\QueueMonitor\QueueMonitor;
-use Angga\QueueMonitor\Repositories\AuditRepository;
+use UptdPelita\QueueMonitor\QueueMonitor;
+use UptdPelita\QueueMonitor\Repositories\AuditRepository;
 use Illuminate\Contracts\View\View;
 use Illuminate\Http\Request;
 

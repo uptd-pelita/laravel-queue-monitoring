@@ -1,8 +1,8 @@
 <?php
 
-namespace Angga\QueueMonitor\Data;
+namespace UptdPelita\QueueMonitor\Data;
 
-use Angga\QueueMonitor\Enums\JobState;
+use UptdPelita\QueueMonitor\Enums\JobState;
 use Carbon\CarbonImmutable;
 
 /**

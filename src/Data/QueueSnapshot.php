@@ -1,6 +1,6 @@
 <?php
 
-namespace Angga\QueueMonitor\Data;
+namespace UptdPelita\QueueMonitor\Data;
 
 /**
  * Point-in-time counters for a single connection + queue.

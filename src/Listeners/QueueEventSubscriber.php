@@ -1,11 +1,11 @@
 <?php
 
-namespace Angga\QueueMonitor\Listeners;
+namespace UptdPelita\QueueMonitor\Listeners;
 
-use Angga\QueueMonitor\QueueMonitor;
-use Angga\QueueMonitor\Repositories\JobHistoryRepository;
-use Angga\QueueMonitor\Repositories\MetricsRepository;
-use Angga\QueueMonitor\Repositories\WorkerRepository;
+use UptdPelita\QueueMonitor\QueueMonitor;
+use UptdPelita\QueueMonitor\Repositories\JobHistoryRepository;
+use UptdPelita\QueueMonitor\Repositories\MetricsRepository;
+use UptdPelita\QueueMonitor\Repositories\WorkerRepository;
 use Carbon\CarbonImmutable;
 use Illuminate\Contracts\Events\Dispatcher;
 use Illuminate\Contracts\Queue\Job;

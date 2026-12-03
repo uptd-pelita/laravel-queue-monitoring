@@ -1,6 +1,6 @@
 @php
-    $flash = session(\Angga\QueueMonitor\Http\Controllers\Controller::FLASH_KEY);
-    $failedCount = rescue(fn () => app(\Angga\QueueMonitor\Repositories\FailedJobRepository::class)->count(), 0, false);
+    $flash = session(\UptdPelita\QueueMonitor\Http\Controllers\Controller::FLASH_KEY);
+    $failedCount = rescue(fn () => app(\UptdPelita\QueueMonitor\Repositories\FailedJobRepository::class)->count(), 0, false);
     $navItems = [
         ['route' => 'queue-monitor.dashboard', 'active' => ['queue-monitor.dashboard', 'queue-monitor.queues.*'], 'label' => 'Dashboard'],
         ['route' => 'queue-monitor.jobs.index', 'active' => ['queue-monitor.jobs.*'], 'label' => 'Recent jobs'],
@@ -18,7 +18,7 @@
         <button type="button" class="qm-live" data-qm-live-toggle aria-pressed="true" title="Toggle automatic refresh">
             <span class="qm-live__dot" aria-hidden="true"></span><span data-qm-live-label>Live</span>
         </button>
-        @if(config('queue-monitor.dark_mode', true) && ! \Angga\QueueMonitor\QueueMonitor::embedded())
+        @if(config('queue-monitor.dark_mode', true) && ! \UptdPelita\QueueMonitor\QueueMonitor::embedded())
             <button type="button" class="{{ $ui('btn btn-secondary btn-sm') }}" data-qm-dark-toggle title="Toggle dark mode">Theme</button>
         @endif
     </div>

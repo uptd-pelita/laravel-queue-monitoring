@@ -1,12 +1,12 @@
 <?php
 
-namespace Angga\QueueMonitor\Http\Controllers;
+namespace UptdPelita\QueueMonitor\Http\Controllers;
 
-use Angga\QueueMonitor\Data\QueueSnapshot;
-use Angga\QueueMonitor\Repositories\FailedJobRepository;
-use Angga\QueueMonitor\Repositories\MetricsRepository;
-use Angga\QueueMonitor\Repositories\WorkerRepository;
-use Angga\QueueMonitor\Services\QueueRegistry;
+use UptdPelita\QueueMonitor\Data\QueueSnapshot;
+use UptdPelita\QueueMonitor\Repositories\FailedJobRepository;
+use UptdPelita\QueueMonitor\Repositories\MetricsRepository;
+use UptdPelita\QueueMonitor\Repositories\WorkerRepository;
+use UptdPelita\QueueMonitor\Services\QueueRegistry;
 use Illuminate\Contracts\View\View;
 use Throwable;
 

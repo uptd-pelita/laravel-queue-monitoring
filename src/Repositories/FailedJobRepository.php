@@ -1,8 +1,8 @@
 <?php
 
-namespace Angga\QueueMonitor\Repositories;
+namespace UptdPelita\QueueMonitor\Repositories;
 
-use Angga\QueueMonitor\Data\FailedJob;
+use UptdPelita\QueueMonitor\Data\FailedJob;
 use Carbon\CarbonInterface;
 use Illuminate\Database\Query\Builder;
 use Illuminate\Pagination\LengthAwarePaginator;

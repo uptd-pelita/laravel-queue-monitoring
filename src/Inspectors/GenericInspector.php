@@ -1,9 +1,9 @@
 <?php
 
-namespace Angga\QueueMonitor\Inspectors;
+namespace UptdPelita\QueueMonitor\Inspectors;
 
-use Angga\QueueMonitor\Data\QueuedJob;
-use Angga\QueueMonitor\Enums\JobState;
+use UptdPelita\QueueMonitor\Data\QueuedJob;
+use UptdPelita\QueueMonitor\Enums\JobState;
 use Illuminate\Contracts\Queue\ClearableQueue;
 use Illuminate\Contracts\Queue\Queue;
 use Illuminate\Pagination\LengthAwarePaginator;

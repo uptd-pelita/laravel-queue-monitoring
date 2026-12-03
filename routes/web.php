@@ -1,15 +1,15 @@
 <?php
 
-use Angga\QueueMonitor\Http\Controllers\ApiController;
-use Angga\QueueMonitor\Http\Controllers\AssetController;
-use Angga\QueueMonitor\Http\Controllers\AuditController;
-use Angga\QueueMonitor\Http\Controllers\BatchController;
-use Angga\QueueMonitor\Http\Controllers\DashboardController;
-use Angga\QueueMonitor\Http\Controllers\FailedJobController;
-use Angga\QueueMonitor\Http\Controllers\JobHistoryController;
-use Angga\QueueMonitor\Http\Controllers\MetricsController;
-use Angga\QueueMonitor\Http\Controllers\QueueController;
-use Angga\QueueMonitor\Http\Controllers\WorkerController;
+use UptdPelita\QueueMonitor\Http\Controllers\ApiController;
+use UptdPelita\QueueMonitor\Http\Controllers\AssetController;
+use UptdPelita\QueueMonitor\Http\Controllers\AuditController;
+use UptdPelita\QueueMonitor\Http\Controllers\BatchController;
+use UptdPelita\QueueMonitor\Http\Controllers\DashboardController;
+use UptdPelita\QueueMonitor\Http\Controllers\FailedJobController;
+use UptdPelita\QueueMonitor\Http\Controllers\JobHistoryController;
+use UptdPelita\QueueMonitor\Http\Controllers\MetricsController;
+use UptdPelita\QueueMonitor\Http\Controllers\QueueController;
+use UptdPelita\QueueMonitor\Http\Controllers\WorkerController;
 use Illuminate\Support\Facades\Route;
 
 $queueName = '[^/]+';

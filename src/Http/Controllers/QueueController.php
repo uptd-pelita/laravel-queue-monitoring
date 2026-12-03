@@ -1,11 +1,11 @@
 <?php
 
-namespace Angga\QueueMonitor\Http\Controllers;
+namespace UptdPelita\QueueMonitor\Http\Controllers;
 
-use Angga\QueueMonitor\Enums\JobState;
-use Angga\QueueMonitor\Repositories\MetricsRepository;
-use Angga\QueueMonitor\Services\QueueRegistry;
-use Angga\QueueMonitor\Support\PayloadPresenter;
+use UptdPelita\QueueMonitor\Enums\JobState;
+use UptdPelita\QueueMonitor\Repositories\MetricsRepository;
+use UptdPelita\QueueMonitor\Services\QueueRegistry;
+use UptdPelita\QueueMonitor\Support\PayloadPresenter;
 use Illuminate\Contracts\View\View;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;

@@ -1,8 +1,8 @@
 <?php
 
-namespace Angga\QueueMonitor\Repositories;
+namespace UptdPelita\QueueMonitor\Repositories;
 
-use Angga\QueueMonitor\QueueMonitor;
+use UptdPelita\QueueMonitor\QueueMonitor;
 use Carbon\CarbonImmutable;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\Cache;

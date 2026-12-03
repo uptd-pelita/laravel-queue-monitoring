@@ -1,6 +1,6 @@
 <?php
 
-namespace Angga\QueueMonitor;
+namespace UptdPelita\QueueMonitor;
 
 use Illuminate\Database\ConnectionInterface;
 use Illuminate\Database\Query\Builder;

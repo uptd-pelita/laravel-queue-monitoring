@@ -1,9 +1,9 @@
 <?php
 
-namespace Angga\QueueMonitor\Http\Controllers;
+namespace UptdPelita\QueueMonitor\Http\Controllers;
 
-use Angga\QueueMonitor\QueueMonitor;
-use Angga\QueueMonitor\Repositories\WorkerRepository;
+use UptdPelita\QueueMonitor\QueueMonitor;
+use UptdPelita\QueueMonitor\Repositories\WorkerRepository;
 use Illuminate\Contracts\View\View;
 use Illuminate\Http\RedirectResponse;
 

@@ -1,4 +1,4 @@
-@php($assetVersion = \Angga\QueueMonitor\QueueMonitor::assetVersion())
+@php($assetVersion = \UptdPelita\QueueMonitor\QueueMonitor::assetVersion())
 @if($ui->name() === 'bootstrap' && config('queue-monitor.assets.bootstrap'))
     <link rel="stylesheet" href="{{ config('queue-monitor.assets.bootstrap') }}" crossorigin="anonymous">
 @endif

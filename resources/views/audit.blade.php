@@ -1,4 +1,4 @@
-@extends(\Angga\QueueMonitor\QueueMonitor::layout())
+@extends(\UptdPelita\QueueMonitor\QueueMonitor::layout())
 
 @section('qm-subtitle')
     Every action taken from this dashboard (kept {{ (int) (config('queue-monitor.retention.audits') / 24) }} days).

@@ -1,6 +1,6 @@
 <?php
 
-namespace Angga\QueueMonitor\Support;
+namespace UptdPelita\QueueMonitor\Support;
 
 /**
  * Maps semantic UI element names to the CSS classes of the active theme.

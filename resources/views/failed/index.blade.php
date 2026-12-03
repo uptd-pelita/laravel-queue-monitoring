@@ -1,4 +1,4 @@
-@extends(\Angga\QueueMonitor\QueueMonitor::layout())
+@extends(\UptdPelita\QueueMonitor\QueueMonitor::layout())
 
 @section('qm-subtitle')
     {{ $fmt->number($jobs->total()) }} failed job(s){{ $filtered ? ' match the filters' : '' }}

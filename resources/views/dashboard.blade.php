@@ -1,4 +1,4 @@
-@extends(\Angga\QueueMonitor\QueueMonitor::layout())
+@extends(\UptdPelita\QueueMonitor\QueueMonitor::layout())
 
 @section('qm-subtitle')
     {{ $snapshots->count() }} queue(s) on {{ $snapshots->pluck('connection')->unique()->count() }} connection(s) · refreshed {{ now()->format('H:i:s') }}
@@ -29,7 +29,7 @@
 @endsection
 
 @section('qm-content')
-    @unless(\Angga\QueueMonitor\QueueMonitor::installed())
+    @unless(\UptdPelita\QueueMonitor\QueueMonitor::installed())
         <div class="{{ $ui('alert alert-info') }}">Run <code>php artisan migrate</code> and restart your workers to enable job history, metrics, the worker list and the audit log.</div>
     @endunless
 

@@ -1,6 +1,6 @@
 <?php
 
-namespace Angga\QueueMonitor\Http\Controllers;
+namespace UptdPelita\QueueMonitor\Http\Controllers;
 
 use Symfony\Component\HttpFoundation\BinaryFileResponse;
 

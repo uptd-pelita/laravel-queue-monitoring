@@ -1,6 +1,6 @@
 <?php
 
-namespace Angga\QueueMonitor\Http\Middleware;
+namespace UptdPelita\QueueMonitor\Http\Middleware;
 
 use Closure;
 use Illuminate\Http\Request;
